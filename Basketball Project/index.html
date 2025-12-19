@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="index.css">
+        <title>Basketball Match</title>
+    </head>
+    <body>
+        <div class="container">
+            <div class="main">
+                <h3 class="headlines">HOME</h3>
+                <p class="squres" id="num1-el"></p>
+                <div class="sub">
+                    <button class="btns" onclick="add1Point()">+1</button>
+                    <button class="btns" onclick="add2Points()">+2</button>
+                    <button class="btns" onclick="add3Points()">+3</button>
+                </div>
+                <button class="reset" onclick="reset()">RESET</button>
+            </div>
+            <div class="main">
+                <h3 class="headlines">GUEST</h3>
+                <p class="squres" id="num2-el"></p>
+                <div class="sub">
+                    <button class="btns" onclick="add1Point_2()">+1</button>
+                    <button class="btns" onclick="add2Points_2()">+2</button>
+                    <button class="btns" onclick="add3Points_2()">+3</button>
+                </div>
+                <button class="reset" onclick="reset_2()">RESET</button>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>

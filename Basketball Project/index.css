@@ -1,0 +1,79 @@
+body{
+    background: #031647;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.headlines{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+@font-face {
+    font-family: 'ScoreBoard';
+    src: url(fonts/scoreboard.ttf);
+}
+
+.squres{
+    background-color: black;
+    color: red;
+    text-align: center;
+    border-radius: 5px;
+    width: 150px;
+    height: 100px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 5rem;
+    font-weight: bold;
+    font-family: 'scoreboard';
+}
+
+.btns{
+    background-color: #031647;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: rgba(255, 255, 255, 0.7);
+    border-collapse: collapse;
+    padding: 8px 12px;
+    float: right;
+    border-radius: 5px;
+    font-family: 'ScoreBoard';
+}
+
+.sub{
+    display: flex;
+    gap: 10px;
+}
+
+.btns:hover{
+    border:2px solid red;
+    color: white;
+}
+
+.reset{
+    background-color: #031647;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: rgba(255, 255, 255, 0.7);
+    border-collapse: collapse;
+    padding: 8px 12px;
+    float: right;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-family: 'ScoreBoard';
+}
+
+.reset:hover{
+    border:2px solid red;
+    color: white;
+}
